@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 720" role="img" aria-label="Paula Beasley monogram">
+<defs><linearGradient id="p" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2b1d3a"/><stop offset="1" stop-color="#4a3a5c"/></linearGradient></defs>
+<rect width="600" height="720" fill="url(#p)"/>
+<circle cx="520" cy="90" r="190" fill="#e76f51" opacity=".85"/><circle cx="60" cy="680" r="210" fill="#f4a261" opacity=".55"/>
+<text x="300" y="420" font-family="Georgia, serif" font-size="230" font-weight="700" fill="#fdf8f3" text-anchor="middle">PB</text>
+<text x="300" y="500" font-family="Helvetica, Arial, sans-serif" font-size="26" letter-spacing="8" fill="#fdf8f3" opacity=".8" text-anchor="middle">MARKETING · STRATEGY</text>
+</svg>
